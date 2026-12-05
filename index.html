@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Підготовка до фінального іспиту з теорії ймовірностей | STAT2100 Final Prep</title>
+  <meta name="description" content="Карта іспиту, 9 шаблонів задач і послідовний план підготовки до фіналу.">
+  <link rel="stylesheet" href="assets/katex.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>try{var t=localStorage.getItem("fp-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <div class="shell">
+    <nav class="side" id="side" aria-label="Навігація">
+  <a class="brand" href="index.html">Фінал: Ймовірність<span>STAT2100 · KSE 2026</span></a>
+  <button class="search-trigger" type="button" data-search-open><span>Пошук по гайду</span><kbd>Cmd+K</kbd></button>
+  <ol class="nav-list"><li class="is-here"><a href="index.html">Старт і план</a><ol class="toc"><li><a href="#sec-1-як-влаштований-іспит">Як влаштований іспит</a></li><li><a href="#sec-2-як-mock-final-і-review-practice-">Як Mock Final і Review Practice лягають на 9 шаблонів</a></li><li><a href="#sec-3-план-підготовки-крок-за-кроком">План підготовки крок за кроком</a></li><li><a href="#sec-4-зв-язок-із-повним-конспектом-лек">Зв'язок із повним конспектом лекцій</a></li></ol></li><li class=""><a href="01-cheatsheet.html">Чит-шіт і A4</a></li><li class=""><a href="02-distributions.html">Розподіли</a></li><li class=""><a href="03-parts-3-4.html">Частини III і IV</a></li><li class=""><a href="04-patterns.html">9 шаблонів задач</a></li><li class=""><a href="05-mock-final.html">Розбір Mock Final</a></li><li class=""><a href="06-review-drill.html">Тренажер і Review</a></li></ol>
+  <div class="side-links">
+    <a href="https://saveliikozlov.github.io/probability-notes/" target="_blank" rel="noopener">Повний конспект лекцій</a>
+    <a href="https://saveliikozlov.github.io/probability-notes/e-sheet.html" target="_blank" rel="noopener">Аркуш A4 з конспекту</a>
+  </div>
+</nav>
+    <main>
+      <div class="topbar">
+        <button type="button" class="menu-btn" data-menu aria-controls="side">Меню</button>
+        <button type="button" class="search-mini" data-search-open>Пошук</button>
+        
+        <button type="button" class="theme-btn" data-theme-toggle>Тема</button>
+      </div>
+      <article class="content is-home">
+        <header class="page-header">
+          <p class="eyebrow">KSE · STAT2100 · Фінальний іспит 2026</p>
+          <h1>Підготовка до фінального іспиту з теорії ймовірностей</h1>
+        </header>
+        <p class="lead">Це робочий центр підготовки до фінального іспиту STAT2100. Тут зібрані чит-шіт для аркуша A4, прості пояснення розподілів і частин III та IV, 9 повторюваних шаблонів задач, повний розбір Mock Final і тренажер у браузері.</p>
+<div class="grid-cards">
+  <a class="card-link" href="01-cheatsheet.html">
+    <strong>1. Чит-шіт і аркуш A4</strong>
+    <span>Усі формули, правила, що їх немає в довідці іспиту, і друк у дві колонки (Cmd+P).</span>
+  </a>
+  <a class="card-link" href="02-distributions.html">
+    <strong>2. Гід по розподілах</strong>
+    <span>Як за 5 секунд впізнати потрібний закон, порівняльні таблиці і пастки з параметрами.</span>
+  </a>
+  <a class="card-link" href="03-parts-3-4.html">
+    <strong>3. Частини III і IV простими словами</strong>
+    <span>Щільності, трикутники, перетворення, Чебишов, ЦГТ, Пуассон і Вінер зі схемами.</span>
+  </a>
+  <a class="card-link" href="04-patterns.html">
+    <strong>4. 9 шаблонів екзаменаційних задач</strong>
+    <span>Покрокові рецепти для кожної форми задачі і готові формулювання англійською.</span>
+  </a>
+  <a class="card-link" href="05-mock-final.html">
+    <strong>5. Розбір Mock Final (100 балів)</strong>
+    <span>A1..A10 і Problems 1..7 з підказками, розв'язками, таймером на 120 хв і прогресом.</span>
+  </a>
+  <a class="card-link" href="06-review-drill.html">
+    <strong>6. Тренажер і Review Practice</strong>
+    <span>Інтерактивні тести у браузері та повний розбір R1..R16, M1..M27, C1..C10 і P1..P5.</span>
+  </a>
+</div>
+<h2 id="sec-1-як-влаштований-іспит">Як влаштований іспит</h2>
+<p>За форматом Mock Final іспит триває 120 хвилин, дає 100 сирих балів (які конвертуються у 30 балів курсу) і дозволяє принести один рукописний аркуш A4 з теорією.</p>
+<table>
+<thead>
+<tr>
+<th>Частина</th>
+<th>Що всередині</th>
+<th>Бали</th>
+<th>Звідки беруться бали</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Part A: Quick checks</td>
+<td>4 True/False (A1..A4) і 6 тестів (A5..A10)</td>
+<td>20</td>
+<td>Означення, базові контрприклади, швидкі формули. Найвища віддача на годину підготовки.</td>
+</tr>
+<tr>
+<td>Part B: Problems 1..3</td>
+<td>Байєс (P1), дискретні закони й PGF (P2), спільна таблиця 2x2 (P3)</td>
+<td>36</td>
+<td>Перша половина курсу. Прості арифметичні шаблони без складних інтегралів.</td>
+</tr>
+<tr>
+<td>Part B: Problems 4..5</td>
+<td>Неперервна щільність і <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">Y = T^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> (P4), спільна щільність на трикутнику (P5)</td>
+<td>24</td>
+<td>Частина III курсу. Основні навички: нормування, повна CDF, межі інтегралу, носій.</td>
+</tr>
+<tr>
+<td>Part B: Problems 6..7</td>
+<td>Середнє <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>T</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\bar{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8201em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1667em;"><span class="mord">ˉ</span></span></span></span></span></span></span></span></span></span>, Чебишов, ЦГТ, наближення Bin (P6), Пуассон і Вінер (P7)</td>
+<td>20</td>
+<td>Частина IV курсу. Короткі формули, якщо не плутати <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.3669em;"></span><span class="mrel">=</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo></mrow><annotation encoding="application/x-tex">\le</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mrel">≤</span></span></span></span> і <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≈</mo></mrow><annotation encoding="application/x-tex">\approx</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4831em;"></span><span class="mrel">≈</span></span></span></span> та прирости зі значеннями.</td>
+</tr>
+</tbody>
+</table>
+<section class="box box-intuition"><header>Простими словами: Чому цей іспит реально закрити без зубріння</header><div class="box-body"><p>Mock Final і Review Practice повторюють одні й ті самі 9 типів задач. Наприклад, таблиця <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2\times 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> у Mock Problem 3 збігається з M16..M18, трикутник <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>y</mi><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0 &lt; y &lt; x &lt; 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6835em;vertical-align:-0.0391em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7335em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> у Mock Problem 5 збігається з M19, а задача про <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Bin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>400</mn><mo separator="true">,</mo><mn>0.3</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Bin}(400, 0.3)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Bin</span></span><span class="mopen">(</span><span class="mord">400</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0.3</span><span class="mclose">)</span></span></span></span> у Mock Problem 6(d) збігається з M22. Коли ти бачиш шаблон, задача розв'язується за 3 або 4 звичні кроки.</p>
+</div></section><h2 id="sec-2-як-mock-final-і-review-practice-">Як Mock Final і Review Practice лягають на 9 шаблонів</h2>
+<table>
+<thead>
+<tr>
+<th>№</th>
+<th>Шаблон задачі</th>
+<th>У Mock Final</th>
+<th>У Review Practice</th>
+<th>Де вчити</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>True/False і ремонт хибних тверджень</td>
+<td>A1..A4</td>
+<td>R1..R16</td>
+<td><a href="04-patterns.html">Шаблон 1</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Рахунок, зліченні суми, геометрична ймовірність</td>
+<td>A5, A6, A7</td>
+<td>M1..M3, C1, C2</td>
+<td><a href="04-patterns.html">Шаблон 2</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Повна ймовірність, Байєс, незалежність подій</td>
+<td>Problem 1 (12 б.)</td>
+<td>M4, C3, P1, P2</td>
+<td><a href="04-patterns.html">Шаблон 3</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Дискретні розподіли і PGF <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>X</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">G_X(s)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0785em;">X</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mclose">)</span></span></span></span></td>
+<td>A4, A8, A9, Problem 2 (12 б.)</td>
+<td>M5..M10, C4, C5</td>
+<td><a href="04-patterns.html">Шаблон 4</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Спільна дискретна таблиця <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2\times 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span></td>
+<td>Problem 3 (12 б.)</td>
+<td>M16..M18</td>
+<td><a href="04-patterns.html">Шаблон 5</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Неперервна щільність, повна CDF і <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>g</mi><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Y = g(T)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mclose">)</span></span></span></span></td>
+<td>A3, A10, Problem 4 (12 б.)</td>
+<td>M11..M15, C6..C8, P3</td>
+<td><a href="03-parts-3-4.html">Частини III і IV</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Спільна неперервна щільність на трикутнику</td>
+<td>Problem 5 (12 б.)</td>
+<td>M19</td>
+<td><a href="03-parts-3-4.html">Частини III і IV</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Середнє <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>T</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\bar{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8201em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8201em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1667em;"><span class="mord">ˉ</span></span></span></span></span></span></span></span></span></span>, Чебишов, ЗВЧ, ЦГТ, наближення Bin</td>
+<td>Problem 6 (12 б.)</td>
+<td>M20..M23, C9, P5</td>
+<td><a href="03-parts-3-4.html">Частини III і IV</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Процеси Пуассона й Вінера і короткі доведення</td>
+<td>Problem 7 (8 б.)</td>
+<td>M24..M27, C10, P4</td>
+<td><a href="03-parts-3-4.html">Частини III і IV</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="sec-3-план-підготовки-крок-за-кроком">План підготовки крок за кроком</h2>
+<p>Не починай із перечитування всіх 12 розділів лекцій підряд. Рухайся від найшвидших балів і найскладніших для тебе тем.</p>
+<ol>
+<li><strong>Етап 1: зняти страх перед частинами III і IV (90 хв).</strong> Прочитай сторінку <a href="03-parts-3-4.html">Частини III і IV простими словами</a> разом зі схемами. Потім одразу пройди режим &quot;Частини III і IV: пастки&quot; у <a href="06-review-drill.html">тренажері</a>.</li>
+<li><strong>Етап 2: закріпити вибір розподілу й True/False (60 хв).</strong> Проглянь <a href="02-distributions.html">Гід по розподілах</a>. Пройди два режими тренажера: &quot;Впізнай розподіл / шаблон&quot; і &quot;Правда чи хиба&quot;. Це дає майже безкоштовні 20 балів Part A.</li>
+<li><strong>Етап 3: прогнати 9 шаблонів на Mock Final (2 год).</strong> Відкрий <a href="05-mock-final.html">Розбір Mock Final</a>, запусти таймер і спробуй розв'язати кожну задачу на аркуші до того, як відкриватимеш розв'язок. Відмічай чекбокси лише там, де зробив сам без підглядання.</li>
+<li><strong>Етап 4: зібрати власний рукописний аркуш A4 (45 хв).</strong> Відкрий <a href="01-cheatsheet.html">Чит-шіт і A4</a>. Перепиши від руки формули, яких немає у базовій довідці, і короткі нагадування для тих задач, де помилявся на Етапі 3.</li>
+<li><strong>Етап 5: добити слабкі місця (60 хв).</strong> Повернися у <a href="06-review-drill.html">Review Practice</a> і розв'яжи короткі доведення P1..P5 та всі задачі зі списку власних помилок.</li>
+</ol>
+<h2 id="sec-4-зв-язок-із-повним-конспектом-лек">Зв'язок із повним конспектом лекцій</h2>
+<p>Цей сайт дає швидкий шлях до розв'язання задач. Якщо захочеш подивитися повне лекційне доведення, слайди або задачі з Problem Sets, відкривай відповідний розділ у твоєму конспекті:</p>
+<ul>
+<li><a href="https://saveliikozlov.github.io/probability-notes/">Розділи 1..7 (Основи й дискретні величини)</a></li>
+<li><a href="https://saveliikozlov.github.io/probability-notes/08-continuous.html">Розділ 8: Неперервні величини</a></li>
+<li><a href="https://saveliikozlov.github.io/probability-notes/09-transformations.html">Розділ 9: Перетворення й випадкові вектори</a></li>
+<li><a href="https://saveliikozlov.github.io/probability-notes/10-conditional-mvn.html">Розділ 10: Умовні розподіли й нормальний вектор</a></li>
+<li><a href="https://saveliikozlov.github.io/probability-notes/11-limit-theorems.html">Розділ 11: Нерівності, збіжність, ЗВЧ і ЦГТ</a></li>
+<li><a href="https://saveliikozlov.github.io/probability-notes/12-processes.html">Розділ 12: Процеси Пуассона й Вінера</a></li>
+</ul>
+
+      </article>
+    </main>
+  </div>
+  <div class="search-modal" id="searchModal" hidden role="dialog" aria-label="Пошук">
+    <div class="search-card">
+      <input type="search" id="searchInput" placeholder="Введи розподіл, теорему, формулу або номер задачі..." autocomplete="off">
+      <ul id="searchResults"></ul>
+    </div>
+  </div>
+  <script src="assets/search.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
